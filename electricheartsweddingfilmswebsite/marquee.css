@@ -1,0 +1,38 @@
+/* Marquee Section */
+.marquee-wrapper {
+    overflow: hidden;
+    white-space: nowrap;
+    background: var(--color-heading);
+    color: var(--color-white);
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.marquee {
+    display: inline-block;
+    animation: marquee 20s linear infinite;
+}
+
+.marquee span {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Add some extra space for the fixed nav */
+body {
+    padding-top: 0;
+    /* Nav is floating now, but we want hero full screen */
+}

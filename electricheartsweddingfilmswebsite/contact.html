@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Electric Hearts Wedding Films</title>
+    <meta name="description" content="Get in touch to check availability for your wedding day.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="marquee.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Electric Hearts</a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="portfolio.html">Work</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#packages">Packages</a></li>
+                <li><a href="contact.html" class="btn-nav">Enquire</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact contact-page-wrapper">
+        <div class="container contact-wrapper">
+            <div class="contact-text">
+                <h1 class="section-title">Let's Create Magic</h1>
+                <p class="lead" style="margin-bottom: 2rem;">We'd love to hear your story. Fill out the form below and
+                    we'll get back to you with our availability and brochure.</p>
+                <p>We take on a limited number of weddings each year to ensure every film gets the attention it
+                    deserves.</p>
+                <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 2rem 0;">
+                <p><strong>Location:</strong> Melbourne, Victoria</p>
+                <p><strong>Email:</strong> <a href="mailto:hello@electrichearts.com.au">hello@electrichearts.com.au</a>
+                </p>
+                <p><strong>Instagram:</strong> <a href="#">@electricheartsfilms</a></p>
+            </div>
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Your Names</label>
+                    <input type="text" id="name" name="name" required placeholder="e.g. Jack & Jill">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Wedding Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div class="form-group">
+                    <label for="venue">Venue / Location</label>
+                    <input type="text" id="venue" name="venue">
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell us about your day</label>
+                    <textarea id="message" name="message" rows="5" required
+                        placeholder="What's your vibe? How did you meet?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Check Availability</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="copyright">&copy; 2026 Electric Hearts Wedding Films. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Vimeo</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
